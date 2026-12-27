@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.momo9z0.twa",
+    "sha256_cert_fingerprints": ["CD:E8:4D:BF:FB:B2:5B:22:09:B8:FB:E7:9B:11:EE:A4:8B:0E:8D:E3:8D:E0:B3:19:F3:F3:3B:50:35:D1:AF:61"]
+  }
+}]
